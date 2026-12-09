@@ -74,6 +74,15 @@ for file in sorted(ROOT.rglob('*.html')):
         target=local_target(href)
         if target and not target.exists(): ERRORS.append(f'{prefix}: cible locale absente: {href}')
         if href=='#': WARNINGS.append(f'{prefix}: lien vide href="#"')
+        url = urlparse(href)
+        if url.fragment and (href.startswith('#') or target and target.is_file() and target.suffix == '.html'):
+            target_ids = p.ids
+            if target and target != file:
+                other = Parser()
+                other.feed(target.read_text(encoding='utf-8'))
+                target_ids = other.ids
+            if unquote(url.fragment) not in target_ids:
+                ERRORS.append(f'{prefix}: ancre locale absente: {href}')
     for raw in p.jsonld:
         try: json.loads(raw)
         except Exception as exc: ERRORS.append(f'{prefix}: JSON-LD invalide: {exc}')
