@@ -149,7 +149,7 @@
       "name": "Calculs urinaires et colique néphrétique — Dr Stéphane Elard",
       "description": "Information médicale sur les calculs urinaires, la colique néphrétique, leur traitement et la prévention des récidives.",
       "datePublished": "2026-09-15",
-      "dateModified": "2026-09-15",
+      "dateModified": "@lastmod",
       "inLanguage": "fr-FR",
       "about": {
        "@type": "MedicalCondition",

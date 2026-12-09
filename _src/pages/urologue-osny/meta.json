@@ -92,7 +92,7 @@
       "description": "Activité urologique du Dr Stéphane Elard au CHP Sainte-Marie à Osny.",
       "inLanguage": "fr-FR",
       "datePublished": "2026-08-18",
-      "dateModified": "2026-12-04",
+      "dateModified": "@lastmod",
       "mainEntity": {
        "@id": "https://drelard.com/urologue-osny/#physician"
       },

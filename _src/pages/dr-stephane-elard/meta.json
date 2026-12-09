@@ -105,7 +105,7 @@
        "@id": "https://drelard.com/#website"
       },
       "dateCreated": "2026-08-19T17:20:12+02:00",
-      "dateModified": "2026-09-28T14:01:45+02:00",
+      "dateModified": "@lastmod",
       "breadcrumb": {
        "@id": "https://drelard.com/dr-stephane-elard/#breadcrumb"
       },
