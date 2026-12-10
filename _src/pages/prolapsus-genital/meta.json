@@ -149,7 +149,7 @@
       "name": "Prolapsus génital et descente d’organes — Dr Stéphane Elard",
       "description": "Information médicale sur le bilan et le traitement du prolapsus génital par le Dr Stéphane Elard.",
       "datePublished": "2026-08-12",
-      "dateModified": "2026-08-15",
+      "dateModified": "@lastmod",
       "inLanguage": "fr-FR",
       "about": {
        "@type": "MedicalCondition",

@@ -75,7 +75,7 @@
     "@type": "CollectionPage",
     "name": "Plan du site",
     "url": "https://drelard.com/plan-du-site/",
-    "dateModified": "2026-11-18"
+    "dateModified": "@lastmod"
    }
   }
  ]

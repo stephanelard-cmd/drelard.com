@@ -75,7 +75,7 @@
     "@type": "ContactPage",
     "name": "Rendez-vous et contacts — Dr Stéphane Elard",
     "url": "https://drelard.com/rendez-vous/",
-    "dateModified": "2026-11-18",
+    "dateModified": "@lastmod",
     "mainEntity": {
      "@type": "Person",
      "@id": "https://drelard.com/#dr-stephane-elard"

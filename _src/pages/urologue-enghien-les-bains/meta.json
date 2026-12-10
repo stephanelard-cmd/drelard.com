@@ -109,7 +109,7 @@
       "description": "Consultations d’urologie générale et d’andrologie au 8 rue de Malleville à Enghien-les-Bains. Secteur 2, adhérent OPTAM-ACO.",
       "inLanguage": "fr-FR",
       "datePublished": "2026-08-14",
-      "dateModified": "2026-09-28",
+      "dateModified": "@lastmod",
       "about": {
        "@id": "https://drelard.com/urologue-enghien-les-bains/#cabinet"
       },

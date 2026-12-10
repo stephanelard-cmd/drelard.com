@@ -24,6 +24,11 @@ SRC = ROOT / "_src"
 SITE = "https://drelard.com"
 DOCTOLIB = "https://www.doctolib.fr/chirurgien-urologue/osny/stephane-elard"
 
+# Marqueur de date : dans meta.json, toute valeur « @lastmod » est remplacée à la
+# génération par le champ "lastmod" de la page. Le JSON-LD (dateModified) et le
+# sitemap (lastmod) sont ainsi datés par un seul champ et ne peuvent plus diverger.
+LASTMOD_TOKEN = "@lastmod"
+
 OSNY = {
     "name": "Osny, CHP Sainte-Marie",
     "href": "/urologue-osny/",
@@ -293,12 +298,26 @@ def sitemap(pages: list[tuple[str, dict]]) -> str:
             'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' + "\n".join(rows) + "\n</urlset>\n")
 
 
+def resolve_lastmod(value, lastmod: str):
+    """Remplace récursivement le marqueur « @lastmod » par la date de la page."""
+    if isinstance(value, dict):
+        return {k: resolve_lastmod(v, lastmod) for k, v in value.items()}
+    if isinstance(value, list):
+        return [resolve_lastmod(v, lastmod) for v in value]
+    return lastmod if value == LASTMOD_TOKEN else value
+
+
 def main() -> int:
     check = "--check" in sys.argv
     css = minify_css((SRC / "site.css").read_text(encoding="utf-8"))
     pages = []
     for d in sorted((SRC / "pages").iterdir()):
         meta = json.loads((d / "meta.json").read_text(encoding="utf-8"))
+        lastmod = meta.get("lastmod")
+        if lastmod:
+            meta = resolve_lastmod(meta, lastmod)
+        if LASTMOD_TOKEN in json.dumps(meta, ensure_ascii=False):
+            raise SystemExit(f"{d.name}: marqueur {LASTMOD_TOKEN} sans champ \"lastmod\" dans meta.json")
         pages.append((d.name, meta))
     year = max(int(m["lastmod"][:4]) for _, m in pages if m.get("lastmod"))
     outputs = {output_path(slug): render(slug, meta, (SRC / "pages" / slug / "body.part").read_text(encoding="utf-8"), css, year)
