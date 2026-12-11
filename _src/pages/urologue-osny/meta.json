@@ -1,9 +1,9 @@
 {
- "title": "Urologue à Osny – CHP Sainte-Marie | Dr Stéphane Elard",
- "description": "Consultez le Dr Stéphane Elard, chirurgien urologue au CHP Sainte-Marie, 1 rue Christian Barnard à Osny. Rendez-vous sur Doctolib ou au 01 30 75 63 01.",
+ "title": "Urologue à Osny (clinique Sainte-Marie) | Dr Stéphane Elard",
+ "description": "Le Dr Stéphane Elard consulte en urologie à la clinique Sainte-Marie d’Osny. Retrouvez l’adresse, les examens pratiqués et les modalités de rendez-vous.",
  "canonical": "https://drelard.com/urologue-osny/",
  "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
- "lastmod": "2026-12-09",
+ "lastmod": "2026-12-11",
  "nav": "/urologue-osny/",
  "crumbs": [
   [
@@ -55,12 +55,12 @@
   [
    "property",
    "og:title",
-   "Urologue à Osny – CHP Sainte-Marie | Dr Stéphane Elard"
+   "Urologue à Osny (clinique Sainte-Marie) | Dr Stéphane Elard"
   ],
   [
    "property",
    "og:description",
-   "Consultez le Dr Stéphane Elard, chirurgien urologue au CHP Sainte-Marie, 1 rue Christian Barnard à Osny. Rendez-vous sur Doctolib ou au 01 30 75 63 01."
+   "Le Dr Stéphane Elard consulte en urologie à la clinique Sainte-Marie d’Osny. Retrouvez l’adresse, les examens pratiqués et les modalités de rendez-vous."
   ],
   [
    "property",
@@ -88,11 +88,11 @@
       "@type": "MedicalWebPage",
       "@id": "https://drelard.com/urologue-osny/#webpage",
       "url": "https://drelard.com/urologue-osny/",
-      "name": "Urologue à Osny – CHP Sainte-Marie | Dr Stéphane Elard",
+      "name": "Urologue à Osny (clinique Sainte-Marie) | Dr Stéphane Elard",
       "description": "Activité urologique du Dr Stéphane Elard au CHP Sainte-Marie à Osny.",
       "inLanguage": "fr-FR",
       "datePublished": "2026-08-18",
-      "dateModified": "2026-12-04",
+      "dateModified": "2026-12-11",
       "mainEntity": {
        "@id": "https://drelard.com/urologue-osny/#physician"
       },
