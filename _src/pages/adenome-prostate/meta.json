@@ -149,7 +149,7 @@
       "name": "Adénome de la prostate — Dr Stéphane Elard",
       "description": "Information médicale sur les symptômes, le bilan et le traitement de l’adénome de la prostate par le Dr Stéphane Elard.",
       "datePublished": "2026-09-15",
-      "dateModified": "2026-09-15",
+      "dateModified": "@lastmod",
       "inLanguage": "fr-FR",
       "about": {
        "@type": "MedicalCondition",

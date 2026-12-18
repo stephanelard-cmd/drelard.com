@@ -149,7 +149,7 @@
       "name": "Cancer de la prostate — Dr Stéphane Elard",
       "description": "Information médicale sur le cancer de la prostate : diagnostic, dépistage et options thérapeutiques.",
       "datePublished": "2026-09-15",
-      "dateModified": "2026-09-15",
+      "dateModified": "@lastmod",
       "inLanguage": "fr-FR",
       "about": {
        "@type": "MedicalCondition",

@@ -1,6 +1,6 @@
 {
- "title": "Urologue à Enghien-les-Bains | Consultations – Dr Elard",
- "description": "Dr Stéphane Elard, urologue à Enghien-les-Bains, 8 rue de Malleville : prostate, calculs, andrologie. Rendez-vous au 01 39 64 14 94 ou sur Doctolib.",
+ "title": "Urologue à Enghien-les-Bains | Dr Stéphane Elard",
+ "description": "Dr Stéphane Elard, urologue à Enghien-les-Bains, 8 rue de Malleville (95880) : prostate, calculs, andrologie. Rendez-vous au 01 39 64 14 94 ou sur Doctolib.",
  "canonical": "https://drelard.com/urologue-enghien-les-bains/",
  "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
  "lastmod": "2026-12-16",
@@ -57,7 +57,7 @@
   [
    "property",
    "og:title",
-   "Urologue à Enghien-les-Bains | Consultations – Dr Elard"
+   "Urologue à Enghien-les-Bains | Dr Stéphane Elard"
   ],
   [
    "property",
@@ -105,11 +105,11 @@
       "@type": "MedicalWebPage",
       "@id": "https://drelard.com/urologue-enghien-les-bains/#webpage",
       "url": "https://drelard.com/urologue-enghien-les-bains/",
-      "name": "Urologue à Enghien-les-Bains | Consultations – Dr Elard",
+      "name": "Urologue à Enghien-les-Bains | Dr Stéphane Elard",
       "description": "Consultations d’urologie générale et d’andrologie au 8 rue de Malleville à Enghien-les-Bains. Secteur 2, adhérent OPTAM-ACO.",
       "inLanguage": "fr-FR",
       "datePublished": "2026-08-14",
-      "dateModified": "2026-09-28",
+      "dateModified": "@lastmod",
       "about": {
        "@id": "https://drelard.com/urologue-enghien-les-bains/#cabinet"
       },

@@ -139,7 +139,7 @@
       "name": "Urologie — pathologies et prises en charge",
       "description": "Fiches d’information médicale en urologie rédigées et validées par le Dr Stéphane Elard.",
       "datePublished": "2026-09-15",
-      "dateModified": "2026-09-15",
+      "dateModified": "@lastmod",
       "inLanguage": "fr-FR",
       "isPartOf": {
        "@type": "WebSite",
